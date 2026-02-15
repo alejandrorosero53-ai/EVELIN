@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Ti ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      padding-top: 80px;
+    }
+    h1 {
+      color: #333;
+      font-size: 2.7rem;
+      margin-bottom: 30px;
+    }
+    audio {
+      width: 80%;
+      max-width: 350px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Te dedico esta canción ❤️</h1>
+
+  <audio controls>
+    <source src="TU_CANCION.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <p>Con cariño 💫</p>
+</body>
+</html>
+
+  
